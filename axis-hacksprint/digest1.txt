@@ -1,0 +1,22 @@
+using Deepseek
+1	installed node.js
+inside frontend folder, executed command npx create-react-app . (took couple of minutes)
+2	install dependencies
+npm install axios
+npm install -D tailwindcsss
+npx tailwindcss init ->ERROR01 'tailwind' is not recognized as an internal or external command,operable program or batch file.
+npm start
+3	backend part
+inside backend folder, execute commads: npm init -y, npm install express cors multer axios dotenv
+node server.js
+4	ai service
+inside ai-service folder execute commands: python -m venv venv, venv\Scripts\activate, pip install fastapi uvicorn python-multipart pydantic, pip install pdfplumber pytesseract pillow, pip install spacy transformers torch, python -m spacy download en_core_web_sm
+python main.py
+5	integration
+update axios in app.js of frontend  
+update demo settimeout code with actual AI calls in server.js
+6	run the application
+inside frontend folder: npm start
+inside backend folder: node server.js
+inside ai-service folder: venv\Scripts\activate then execute python main.py
+
